@@ -1,4 +1,4 @@
-# lru
+# Parsimmon
 
 ### A network resilient, persistent full-text search library for the browser and Node.js
 

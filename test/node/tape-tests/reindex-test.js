@@ -75,3 +75,20 @@ test('search', t => {
       })
     })
 })
+
+test('index a document that wasnt in the index from before', t => {
+  t.plan(1)
+  var s = new Readable({ objectMode: true })
+  s.push({
+    id: 78,
+    tokens: 'a totally new doc'
+  })
+  s.push(null)
+  s.pipe(si.feed({ objectMode: true }))
+    .on('finish', function() {
+      t.pass('finished')
+    })
+    .on('error', function(err) {
+      t.error(err)
+    })
+})

@@ -84,14 +84,7 @@ const batch = [
 it('should do some simple indexing', function (done) {
   SearchIndex({
     indexPath: sandboxPath + '/sorting-test',
-    logLevel: 'warn',
-    fieldOptions: [{
-      fieldName: 'price',
-      sortable: true
-    }, {
-      fieldName: 'age',
-      sortable: true
-    }]
+    logLevel: 'warn'
   }, function(err, thisSI){
     si = thisSI
     si.add(batch, {}, function (err) {

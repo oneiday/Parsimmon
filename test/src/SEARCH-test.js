@@ -101,8 +101,6 @@ test('simple SEARCH with 2 clauses', t => {
   })
 })
 
-// TODO: work with gluing documents to search results
-
 test('simple SEARCH with 2 clauses and documents', t => {
   t.plan(1)
   global[indexName].SEARCH(
